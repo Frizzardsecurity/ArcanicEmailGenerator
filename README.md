@@ -21,7 +21,7 @@ python3 main.py -t <TEMPLATE> -u <USER_LIST> -d <OUTPUT_DIRECTORY>
 ```text
 usage: main.py [-h] -t TEMPLATE -u USER_LIST -d OUTPUT_DIRECTORY
 
-Generate personalized .eml files from a template and recipient list.
+Generate batch .eml files from a template and recipient list.
 
 options:
   -h, --help            show this help message and exit
