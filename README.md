@@ -1,4 +1,5 @@
-# ArcanicEmailGenerator
+# ArcanicEmailGenerator `v1.0.0`
+
 
 A lightweight Python CLI utility that generates personalized `.eml` draft files from a base email template and a list of recipient addresses. It automatically replaces recipient placeholders and embeds a unique tracking identifier into every generated message.
 
